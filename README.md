@@ -1,6 +1,6 @@
 ## VLSI   
 
-##Currently working on RTL Design
+## Currently working on RTL Design
 
 ## Tools and Tech
 - Vivado
