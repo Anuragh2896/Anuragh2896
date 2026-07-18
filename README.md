@@ -1,5 +1,13 @@
-## Hi there 👋
+## VLSI   
 
+##Currently working on RTL Design
+
+## Tools and Tech
+- Vivado
+- Cadence
+  - Genus
+  - Innovus
+  - Virtuoso
 <!--
 **Anuragh2896/Anuragh2896** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
