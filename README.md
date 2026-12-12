@@ -1,7 +1,7 @@
-## VLSI   
+## Hey, I'm Anuragh
 
-## Currently working on RTL Design
-
+## Ask me about VLSI,electronics & design
+     currently working on SVA
 ## Tools and Tech
 - Vivado
 - Cadence
