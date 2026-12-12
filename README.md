@@ -1,7 +1,7 @@
 ## Hey, I'm Anuragh
 
 ## Ask me about VLSI,electronics & design
-     currently working on SVA
+- currently working on SVA
 ## Tools and Tech
 - Vivado
 - Cadence
